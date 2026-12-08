@@ -1,0 +1,61 @@
+id,proposed_gold,confidence,reason
+A01,EDU,high,Math anxiety of first-year engineering students; retention
+A02,INDUS,low,Supercritical CO2 oil extraction from agro waste = chemical process; could be ENV (waste valorization) or BIO (food). Track says EDU (track error)
+A03,INDUS,high,Strategy for a space/aerospace sector cluster (aerospace + entrepreneurship)
+A04,INDUS,high,Retaining walls modeled in PLAXIS (civil/geotechnical)
+A05,COMP,high,LTE network measurements (telecommunications)
+A06,BIO,medium,Gut-brain disorder risk factors; compares stats vs ML but finding is about health risk. COMP if you read the method comparison as the contribution
+A07,INDUS,high,Inventory/production management in a rice mill. Track says ENV (humanitarian) - track error
+A08,ENV,medium,"Lead-contaminated mining soils remediated with a fungus; environmental problem, biotech tool. Track says BIO"
+A09,COMP,high,Cyberattack mitigation for e-invoicing (cybersecurity)
+A10,BIO,high,Rehabilitation services in a hospital (health)
+A11,INDUS,medium,Lab access/inventory control for a satellite program; says it is not a standalone software product. COMP is possible
+A12,BIO,high,Nematode control in coffee (agriculture/biotech)
+A13,ENV,high,Tsunami hazard assessment; clustering is the tool (natural hazards)
+A14,INDUS,low,Engineers' thinking style vs opportunity recognition = entrepreneurial cognition; respondents are engineering students so EDU is defensible
+A15,BIO,high,Schizophrenia gene variants (bioinformatics)
+A16,EDU,high,"Pedagogical model for teaching cybersecurity with free software; computing subject, education object. Track says COMP"
+A17,EDU,medium,"Mentoring/self-efficacy of women engineering academics (women and diversity in EE); object is faculty, not students"
+A18,EDU,high,Evaluation culture and student satisfaction
+A19,INDUS,medium,Design and build of a solar-powered grain mill (mechanical); ENV possible
+A20,EDU,high,VR + conversational agents in a physics course; AI words but object is learning
+A21,INDUS,high,R&D project management success factors
+A22,COMP,high,IoT architecture is the contribution
+A23,INDUS,low,Architectural reuse for heritage conservation (civil/architecture); ENV because framed as sustainable design
+A24,BIO,medium,"Mobile app for canine health; app is the tool, problem is animal/public health. COMP possible"
+A25,ENV,high,"Runoff coefficient / hydrological risk (water, natural hazards)"
+A26,INDUS,medium,Digital transformation and competitiveness of exporting firms (technology management). Track says BIO - track error
+A27,COMP,high,P4 programmable networks testbed
+A28,INDUS,low,Organizational coaching of municipal security staff (management); fits no block well. Track says ENV
+A29,EDU,high,Complex thinking via simulations in a telematics course
+A30,ENV,high,Climate change and hydropower potential
+A31,ENV,high,"Biogas from manure (energy, emissions)"
+A32,INDUS,low,Hybrid AI for predictive/prescriptive maintenance in textile production; COMP if the AI framework is the contribution (it is in the CS track)
+A33,ENV,high,Hourly resolution in hydrological/flood modeling
+A34,BIO,high,Bioactive peptides from bread fermentation (biotech/food)
+A35,EDU,high,Teaching AI microethics in curricula
+A36,INDUS,medium,Wood-plastic composite mechanical properties (materials); ENV because recycled waste. Track says ENV
+A37,BIO,high,Rice productivity regressions (agriculture)
+A38,INDUS,medium,Economic dispatch of power systems (electrical); ENV because renewables; COMP because it is an optimization algorithm
+A39,INDUS,medium,Saponin extraction process from quinoa husk (chemical/production); BIO possible
+A40,ENV,high,"Off-grid solar rehabilitation in an Indigenous school (energy, humanitarian); mentions an educational center but not about learning"
+A41,INDUS,high,Automated pet feeder with ESP32 (electrical/automation)
+A42,EDU,high,Virtual lab to improve computer science learning
+A43,COMP,medium,QR information system for asset control; the IT system is the contribution
+A44,EDU,medium,Math programs vs research output in Peruvian universities (management of higher education); bibliometrics
+A45,INDUS,medium,Heat stress risk in a kitchen (occupational safety); BIO possible (health)
+A46,INDUS,medium,BRT evacuation of vulnerable users (logistics/transport); ENV possible (humanitarian)
+A47,INDUS,medium,Parametric design of social housing with QFD-Kano (civil/product design). Track says ENV
+A48,EDU,low,AI-supported management model for university accreditation; accreditation is an EE track. COMP if the AI model is the contribution (track says COMP)
+A49,BIO,high,Biosensors for pesticides in agri-food
+A50,INDUS,low,Open government and digital transformation in public service (technology management); fits no block well. Track says EDU
+A51,COMP,high,SOC with open-source SIEM tools (cybersecurity)
+A52,COMP,high,Security of government data centers (cybersecurity)
+A53,BIO,high,Rhizosphere bacteria of Andean blueberry (agriculture/biotech)
+A54,COMP,medium,Computer vision + neural net reading electric meters; the CV system is the contribution
+A55,EDU,high,Learning-forgetting model in learning analytics
+A56,INDUS,high,ISO 37001 anti-bribery management across cultures
+A57,BIO,medium,Computer-vision nutrition device; problem is nutrition (health). COMP possible (track says COMP)
+A58,ENV,high,Carbon footprint of generative AI (emissions/climate)
+A59,BIO,high,Markov model of prenatal care continuity (health)
+A60,INDUS,high,Salt purification process simulation (chemical)

@@ -1,0 +1,28 @@
+# Core
+pandas>=2.2
+numpy>=1.26
+pyyaml>=6.0
+openpyxl>=3.1
+tqdm>=4.66
+
+# 1. PDF extraction
+pymupdf>=1.24
+
+# 2. Language detection
+lingua-language-detector>=2.0
+
+# 3. Transformers (zero-shot DeBERTa, language XLM-R, SciBERT fine-tuning)
+torch>=2.3
+transformers>=4.44
+sentencepiece>=0.2
+protobuf>=4.25
+accelerate>=0.33
+datasets>=2.20
+
+# 4. Evaluation
+scikit-learn>=1.5
+matplotlib>=3.8
+
+# Dev
+pytest>=8.0
+ruff>=0.5

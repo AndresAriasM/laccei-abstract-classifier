@@ -1,0 +1,6 @@
+id,source_id,gold_primary,gold_secondary,target
+INJ-A35,A35,EDU,,COMP
+INJ-A22,A22,COMP,INDUS,ENV
+INJ-A40,A40,ENV,INDUS,BIO
+INJ-A47,A47,INDUS,,BIO
+INJ-A49,A49,BIO,ENV,EDU

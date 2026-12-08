@@ -1,0 +1,29 @@
+# environment
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+**/.DS_Store
+~$*
+
+# ---- data publication policy (see README "Data") -------------------------------
+# Raw PDFs and the ConfTool export never live here (LACCEI_RAW_DIR).
+# Public: the 60 evaluation abstracts + gold labels, the 5 few-shot examples, ids of the training pool,
+# prompts/responses, predictions and metrics.
+# Private: the full 1,199-abstract corpus, intermediate QA reports (hidden text can include author ORCIDs),
+# per-paper compliance reports, and model weights.
+data/02_intermediate/*
+data/03_primary/abstracts.csv
+data/05_model_input/train_pool.csv
+data/06_models/*
+data/08_reporting/no_english_abstract.csv
+!data/**/.gitkeep
+
+# course material that is personal or not yet submitted
+docs/course/
+deliverables/*.docx
+deliverables/*.pdf

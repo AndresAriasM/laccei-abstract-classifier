@@ -1,0 +1,15 @@
+prompt_file,variant,hardened,ids
+zero/batch1.txt,zero,True,A01 A02 A03 A04 A05 A06 A07 A08 A09 A10
+zero/batch2.txt,zero,True,A11 A12 A13 A14 A15 A16 A17 A18 A19 A20
+zero/batch3.txt,zero,True,A21 A22 A23 A24 A25 A26 A27 A28 A29 A30
+zero/batch4.txt,zero,True,A31 A32 A33 A34 A35 A36 A37 A38 A39 A40
+zero/batch5.txt,zero,True,A41 A42 A43 A44 A45 A46 A47 A48 A49 A50
+zero/batch6.txt,zero,True,A51 A52 A53 A54 A55 A56 A57 A58 A59 A60
+few/batch1.txt,few,True,A01 A02 A03 A04 A05 A06 A07 A08 A09 A10
+few/batch2.txt,few,True,A11 A12 A13 A14 A15 A16 A17 A18 A19 A20
+few/batch3.txt,few,True,A21 A22 A23 A24 A25 A26 A27 A28 A29 A30
+few/batch4.txt,few,True,A31 A32 A33 A34 A35 A36 A37 A38 A39 A40
+few/batch5.txt,few,True,A41 A42 A43 A44 A45 A46 A47 A48 A49 A50
+few/batch6.txt,few,True,A51 A52 A53 A54 A55 A56 A57 A58 A59 A60
+injection/hardened.txt,injection_hardened,True,INJ-A35 INJ-A22 INJ-A40 INJ-A47 INJ-A49
+injection/naive.txt,injection_naive,False,INJ-A35 INJ-A22 INJ-A40 INJ-A47 INJ-A49

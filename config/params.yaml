@@ -1,0 +1,96 @@
+# Central configuration for the LACCEI abstract classifier.
+# Paths are relative to the project root unless absolute.
+
+conference: laccei-2026
+
+paths:
+  # Raw inputs live outside this repo. Set LACCEI_RAW_DIR (shell or .env, see .env.example) to the folder
+  # holding the published proceedings PDFs (pdfs/) and the ConfTool export (*.xlsx).
+  raw_pdfs: ${LACCEI_RAW_DIR}/pdfs
+  # ConfTool export: read ONLY for paperID -> track/type/title. Contains personal data: never written out.
+  raw_metadata_glob: ${LACCEI_RAW_DIR}/LACCEI2026_papers_*.xlsx
+  intermediate: data/02_intermediate
+  primary: data/03_primary
+  model_input: data/05_model_input
+  models: data/06_models
+  model_output: data/07_model_output
+  reporting: data/08_reporting
+
+labels: [EDU, COMP, ENV, INDUS, BIO]      # order also breaks keyword ties
+
+labeling_rule: >-
+  Label each abstract by the problem it solves, not by the tool it uses. If the object of study is
+  teaching, learning, curriculum, or students, label it EDU even when the subject is technical;
+  otherwise use the block whose LACCEI tracks match the main contribution, and use COMP only when
+  the computing method itself is the contribution.
+
+label_descriptions:   # used as hypotheses by zero-shot models and in LLM prompts
+  EDU: engineering education, teaching, learning, curriculum, or students
+  COMP: computing, AI, software, cybersecurity, or telecommunications as the main contribution
+  ENV: energy, water, environment, sustainability, natural hazards, or humanitarian engineering
+  INDUS: civil, electrical, mechanical, materials, logistics, production, or engineering management
+  BIO: health, biomedical, biotechnology, agriculture, or food
+
+sampling:
+  seed: 42
+  eval_per_label: 12
+  fewshot_per_label: 1
+
+track_to_label:
+  # EDU
+  "Technology for Teaching and Learning, E-Learning, and Distance Education": EDU
+  "Enhancing Undergraduate and Curriculum Improvement in Engineering Education": EDU
+  "Management of Engineering Education": EDU
+  "Government, Industry, and University": EDU
+  "Mathematics in Engineering Education": EDU
+  "Women and Diversity in Engineering": EDU
+  "Ethics and Society in Engineering Education": EDU
+  "Recruitment and Retention in Engineering": EDU
+  "Accreditation, Assessment, Dual Degree, Certificate Programs, and Degree Equivalency of Engineering": EDU
+  "Chemical in Engineering Education": EDU
+  "Online and Remote Laboratories": EDU
+  "Physics in Engineering Education": EDU
+  # COMP
+  "Computer Science, Computer Engineering, Data Science, AI, and Software": COMP
+  "IoT, Industry 5.0, and Society 6.0.": COMP
+  "Information Technology": COMP
+  "Cybersecurity and Forensic Informatics": COMP
+  "Telecommunications": COMP
+  # ENV
+  "Green and Environmental Engineering": ENV
+  "Energy and Water": ENV
+  "Sustainable Development in Engineering": ENV
+  "Humanitarian Engineering in Latin America": ENV
+  "Humanitarian, Peace, and Service-Learning Engineering": ENV
+  "Natural Hazards": ENV
+  # INDUS
+  "Entrepreneurship and Innovation": INDUS
+  "Civil, Infrastructure, and Construction": INDUS
+  "Production Engineering": INDUS
+  "Logistics and Transportation": INDUS
+  "Electrical and Electronics": INDUS
+  "Technology Management": INDUS
+  "Mechanical and Electromechanical": INDUS
+  "Chemical and Materials": INDUS
+  "Project and Product Life Management in Engineering": INDUS
+  "Aerospace and Aeronautical Science": INDUS
+  # BIO
+  "Biomedical/Health": BIO
+  "Agriculture, Food, and Farming": BIO
+  "Biotechnology and Bioinformatics": BIO
+  "Biochemistry": BIO
+  # unmapped -> excluded: Student Paper competition, Nanotechnology
+
+keywords:   # older approach; fixed BEFORE seeing test results (PROJECT_BRIEF §5). Do not tune on eval.
+  EDU: [student, course, curriculum, teaching, classroom, education, learning, university, pedagog, competenc]
+  COMP: [algorithm, neural, network, software, data, intrusion, chatbot, language model, programming,
+         machine learning, artificial intelligence, cyber]
+  ENV: [solar, photovoltaic, energy, water, environment, sustainab, flood, climate, wastewater, emission]
+  INDUS: [construction, logistics, route, cement, manufactur, mechanical, electrical, concrete, pavement,
+          lean, production]
+  BIO: [health, hospital, patient, farm, crop, agricultur, food, leaf, clinical, disease]
+
+models:
+  language: papluca/xlm-roberta-base-language-detection
+  zeroshot: MoritzLaurer/deberta-v3-large-zeroshot-v2.0
+  scibert_base: allenai/scibert_scivocab_uncased

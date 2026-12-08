@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+title: "LACCEI Abstract Classifier: classifying engineering-conference abstracts with keyword rules, transformers and LLMs"
+type: software
+authors:
+  - family-names: Arias
+    given-names: Andrés
+version: 0.1.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/AndresAriasM/laccei-abstract-classifier"
+keywords:
+  - natural language processing
+  - text classification
+  - scientific abstracts
+  - zero-shot classification
+  - SciBERT
+  - large language models
+  - prompt injection
+  - LACCEI

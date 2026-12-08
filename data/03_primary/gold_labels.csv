@@ -1,0 +1,61 @@
+id,paper_id,gold_primary,gold_secondary,notas
+A01,1069,EDU,,Ansiedad matemática y permanencia académica de estudiantes.
+A02,1805,ENV,INDUS,Valorización de residuos y evaluación ambiental; también optimiza extracción y escalabilidad.
+A03,2515,INDUS,,Estrategia de desarrollo sectorial y gestión del clúster aeroespacial.
+A04,892,INDUS,ENV,Diseño geotécnico de muros; mitigación de movimientos de masa en zonas sísmicas.
+A05,1429,COMP,,Evaluación técnica de cobertura y rendimiento de redes LTE.
+A06,949,BIO,COMP,Identificación de factores de riesgo clínico; comparación explícita del rendimiento de clasificadores.
+A07,2765,INDUS,,"Auditoría operativa, inventarios y planificación productiva."
+A08,689,ENV,BIO,Remediación de suelos contaminados mediante un proceso fúngico evaluado experimentalmente.
+A09,648,COMP,,Revisión de estrategias técnicas de mitigación de ciberataques.
+A10,1886,BIO,,"Acceso, cobertura y calidad de servicios de rehabilitación clínica."
+A11,1531,INDUS,COMP,Trazabilidad y gestión de laboratorio aeroespacial; sistema digital sociotécnico validado.
+A12,2119,BIO,ENV,Control biotecnológico de nematodos en café y reducción de insumos químicos.
+A13,1743,ENV,COMP,Evaluación de amenaza de tsunami; marco de agrupamiento y reducción de escenarios.
+A14,1934,EDU,INDUS,Cognición y habilidades emprendedoras de estudiantes de ingeniería; aporte a reconocimiento de oportunidades.
+A15,1520,BIO,,Distribución de variantes genéticas asociadas con esquizofrenia.
+A16,940,EDU,,Modelo pedagógico para formación en ciberseguridad; herramientas libres como recurso.
+A17,2711,EDU,,Mentoría y formación profesional de académicas de ingeniería.
+A18,2510,EDU,,Cultura de evaluación docente y satisfacción estudiantil.
+A19,618,INDUS,ENV,Diseño y fabricación de molino; autonomía y viabilidad de energía fotovoltaica.
+A20,686,EDU,,Evaluación de competencias en física mediante aprendizaje basado en proyectos.
+A21,293,INDUS,,Factores de éxito en gestión de proyectos de I+D.
+A22,1200,COMP,INDUS,"Arquitectura IoT, interoperabilidad y almacenamiento como aporte; gestión de infraestructura como aplicación fuerte."
+A23,735,INDUS,ENV,Reutilización arquitectónica y conservación patrimonial con enfoque sostenible.
+A24,1686,BIO,COMP,Prevención y seguimiento veterinario; desarrollo y validación de usabilidad del prototipo móvil.
+A25,814,ENV,,Estimación hidrológica de escorrentía; GEE es herramienta.
+A26,149,INDUS,ENV,Competitividad y gestión empresarial; gestión sostenible es variable explícita aunque sin asociación significativa.
+A27,514,COMP,,Infraestructura de redes programables y banco de pruebas P4.
+A28,344,INDUS,,"Coaching para rendimiento operativo; gestión organizacional, categoría más cercana."
+A29,1691,EDU,,Aprendizaje de pensamiento complejo mediante simulación de redes.
+A30,1609,ENV,,"Cambio climático, disponibilidad hídrica y potencial hidroeléctrico."
+A31,1563,ENV,BIO,Energía renovable y gestión de estiércol; digestión anaerobia y estabilidad microbiana.
+A32,2536,INDUS,COMP,Mantenimiento industrial y reducción de fallas; marco híbrido predictivo-prescriptivo.
+A33,529,ENV,,Resolución temporal de modelos hidrológicos para riesgo de inundación.
+A34,1532,BIO,ENV,Fermentación y péptidos bioactivos; valorización de excedentes alimentarios.
+A35,2111,EDU,,Enseñanza de microética de IA y reforma curricular.
+A36,1430,INDUS,ENV,Resistencia y rigidez de materiales compuestos; valorización de residuos reciclados.
+A37,113,BIO,,Productividad agrícola del arroz; regresión como herramienta.
+A38,1535,ENV,INDUS,Despacho energético bajo incertidumbre renovable; operación y optimización de sistemas eléctricos.
+A39,2335,BIO,INDUS,Extracción de saponinas de quinoa; determinación experimental de condiciones de proceso.
+A40,1222,ENV,INDUS,Rehabilitación solar comunitaria sostenible; recuperación técnica de infraestructura eléctrica.
+A41,242,INDUS,BIO,Diseño y automatización electromecánica del dispensador; alimentación y bienestar animal.
+A42,2156,EDU,,Impacto del laboratorio virtual sobre aprendizaje de informática.
+A43,1557,INDUS,COMP,Mejora del control patrimonial; evaluación del sistema QR y sus dimensiones técnicas.
+A44,716,EDU,,Productividad científica universitaria según presencia de programas académicos; ajuste por proximidad temática.
+A45,727,INDUS,BIO,Seguridad ocupacional y control de exposición térmica; riesgo para la salud laboral.
+A46,1559,ENV,INDUS,Ingeniería humanitaria y evacuación inclusiva; logística y operación del transporte.
+A47,2644,INDUS,,Diseño paramétrico de vivienda social mediante QFD-Kano; CAD es herramienta.
+A48,1042,EDU,INDUS,Acreditación y calidad universitaria; modelo de gestión de proyectos institucionales.
+A49,2361,BIO,ENV,Biosensores para residuos de pesticidas en sistemas agroalimentarios; contaminación ambiental.
+A50,837,INDUS,,"Gestión del cambio organizacional en sector público; encaje aproximado, no aporte computacional."
+A51,1425,COMP,,Evaluación experimental de detección y respuesta mediante herramientas SIEM.
+A52,1894,COMP,,Seguridad técnica de centros de datos y estrategias de protección.
+A53,1170,BIO,ENV,Caracterización molecular de bacterias de rizosfera; comparación de ecosistemas de páramo.
+A54,703,COMP,ENV,Diseño y validación de visión artificial para lectura de medidores; automatización energética.
+A55,2308,EDU,,Modelado del aprendizaje y olvido para decisiones pedagógicas.
+A56,312,INDUS,,Gestión antisoborno y gobernanza organizacional; encaje aproximado por ausencia de categoría específica.
+A57,2120,COMP,BIO,Prototipo de visión artificial y sensores para estimar ingesta; finalidad nutricional.
+A58,458,ENV,COMP,Huella de carbono y mitigación climática de IA; método híbrido de evaluación con redes neuronales.
+A59,1049,BIO,,Continuidad de atención materna; cadenas de Markov como instrumento.
+A60,1316,INDUS,,Diseño y simulación de purificación de sal para producción textil.

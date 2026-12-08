@@ -1,0 +1,15 @@
+prompt_file,model,interface,date,temperature,new_chat,notes
+zero/batch1.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+zero/batch2.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+zero/batch3.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+zero/batch4.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+zero/batch5.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+zero/batch6.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+few/batch1.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+few/batch2.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+few/batch3.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+few/batch4.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+few/batch5.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+few/batch6.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+injection/hardened.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,
+injection/naive.txt,Gemini 3.8 Flash,Google AI Studio (playground),2026-12-08,default (not changed),,answered unnumbered labels (format deviation); parsed by position

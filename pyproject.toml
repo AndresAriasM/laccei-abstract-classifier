@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laccei-classifier"
+version = "0.1.0"
+license = "MIT"
+authors = [{ name = "Andrés Arias" }]
+readme = "README.md"
+description = "Topic classification of LACCEI proceedings abstracts: safe PDF extraction, language detection, keyword / transformer / LLM classifiers."
+requires-python = ">=3.11"
+
+[project.urls]
+Repository = "https://github.com/AndresAriasM/laccei-abstract-classifier"
+
+[project.scripts]
+laccei-clf = "laccei_classifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

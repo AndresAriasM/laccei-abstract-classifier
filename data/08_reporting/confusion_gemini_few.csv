@@ -1,0 +1,6 @@
+,pred_EDU,pred_COMP,pred_ENV,pred_INDUS,pred_BIO
+gold_EDU,11,0,0,1,0
+gold_COMP,0,6,0,1,1
+gold_ENV,0,0,8,2,1
+gold_INDUS,0,0,0,17,1
+gold_BIO,0,0,0,0,11
