@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "laccei-classifier"
 version = "0.1.0"
-authors = [{ name = "Andrés Arias" }]
+authors = [{ name = "Andrés Arias Medina" }]
 readme = "README.md"
 description = "Topic classification of LACCEI proceedings abstracts: safe PDF extraction, language detection, keyword / transformer / LLM classifiers."
 requires-python = ">=3.11"
