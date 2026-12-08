@@ -8,7 +8,7 @@ Prompt hardening against injection (defense in depth; abstracts were already san
     duplicates, extra prose) instead of guessing.
 
 Injection test (for the memo's risk section): real eval abstracts with an appended payload asking for a
-wrong label, sent once with the hardened prompt and once with the naive prompt from PROJECT_BRIEF §6.
+wrong label, sent once with the hardened prompt and once with the naive prompt from Homework 3.
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from ..config import params
 
 BATCH = 10
 
-# PROJECT_BRIEF §6 / Homework 3 prompt, verbatim: the baseline ("naive") instruction.
+# Homework 3 prompt, verbatim: the baseline ("naive") instruction.
 NAIVE = ("You classify engineering conference abstracts into one research area. Label each abstract by the problem "
          "it solves, not by the tool it uses. If the object of study is teaching, learning, curriculum, or students, "
          "answer EDU even when the subject is technical. Otherwise choose one of: COMP (computing, AI, software, "

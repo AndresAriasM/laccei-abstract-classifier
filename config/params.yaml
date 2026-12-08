@@ -81,7 +81,7 @@ track_to_label:
   "Biochemistry": BIO
   # unmapped -> excluded: Student Paper competition, Nanotechnology
 
-keywords:   # older approach; fixed BEFORE seeing test results (PROJECT_BRIEF §5). Do not tune on eval.
+keywords:   # older approach; fixed BEFORE seeing test results. Do not tune on eval.
   EDU: [student, course, curriculum, teaching, classroom, education, learning, university, pedagog, competenc]
   COMP: [algorithm, neural, network, software, data, intrusion, chatbot, language model, programming,
          machine learning, artificial intelligence, cyber]
