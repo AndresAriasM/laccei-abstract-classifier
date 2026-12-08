@@ -120,5 +120,6 @@ AI-proposed labels (88% agreement), which may anchor the annotator. Abstracts wi
 
 ## Use of AI
 
-Claude (Anthropic) helped write the pipeline code, proposed initial labels and drafted documentation. The author
+Claude (Anthropic) helped write the pipeline code, proposed initial labels and drafted documentation. The architecture figure was generated with ChatGPT (OpenAI) from a prompt that specifies the
+pipeline ([`docs/figures/fig1_prompt.md`](docs/figures/fig1_prompt.md)). The author
 chose the problem and the labeling rule, decided every gold label, ran Gemini, and reviewed the code and results.
