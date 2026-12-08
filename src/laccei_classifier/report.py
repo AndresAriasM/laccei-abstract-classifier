@@ -20,9 +20,9 @@ from .config import params, path
 from .evaluate import load_gold
 
 FONT = "Arial"
-HEAD = PatternFill("solid", fgColor="1F3864")
-GOLD = PatternFill("solid", fgColor="FFF2CC")
-OKF = PatternFill("solid", fgColor="E2EFDA")
+HEAD = PatternFill("solid", fgColor="D9D9D9")
+GOLD = PatternFill("solid", fgColor="F2F2F2")
+OKF = PatternFill(fill_type=None)
 THIN = Border(bottom=Side(style="thin", color="BFBFBF"))
 N = 60
 FIRST, LAST = 2, N + 1
@@ -51,7 +51,7 @@ def _rng(col: str) -> str:
 def _style_header(ws, row=1):
     for c in ws[row]:
         if c.value is not None:
-            c.font = Font(name=FONT, bold=True, color="FFFFFF")
+            c.font = Font(name=FONT, bold=True, color="000000")
             c.fill = HEAD
             c.alignment = Alignment(wrap_text=True, vertical="center")
 
@@ -123,7 +123,7 @@ def _evidence(wb, df):
     ws.freeze_panes = "C2"
     ws.auto_filter.ref = f"A1:{C['paper_id']}{LAST}"
     ws[f"{C['gold']}1"].comment = Comment("Human gold label (primary), decided by the author (Andres Arias). "
-                                          "Yellow = human input. Changing it recalculates every metric.", "evidence")
+                                          "Light gray = human input. Changing it recalculates every metric.", "evidence")
     ws[f"{C['track_oficial']}1"].comment = Comment("Official LACCEI 2026 track. NOT the gold label; kept for "
                                                    "comparison only.", "evidence")
 
@@ -342,8 +342,8 @@ README_SHEETS = [
     ("evidence",
      ("One row per evaluation abstract (60): title, abstract, official track, my gold label and secondary label, "
      "the prediction of each of the five methods, and the confidence of the two open transformers."),
-     ("Columns A-L follow the course brief; extra methods start after 'notas'. Green *_ok cells are formulas "
-     "(1 = prediction equals gold). Yellow gold cells can be edited and every metric recalculates."),
+     ("Columns A-L follow the course brief; extra methods start after 'notas'. The *_ok cells are formulas "
+     "(1 = prediction equals gold). Light-gray gold cells can be edited and every metric recalculates."),
      "data/05_model_input/eval_set.csv, data/03_primary/gold_labels.csv, data/07_model_output/*_preds.csv"),
     ("metrics",
      ("Accuracy with 95% confidence interval, macro-F1, flexible accuracy (gold or secondary) and secondary hit "
@@ -382,7 +382,7 @@ README_SHEETS = [
      "data/05_model_input/llm_prompts/injection/; data/07_model_output/gemini_injection_test.csv"),
 ]
 README_NOTES = [
-    ("Legend", "Yellow cells = human gold labels (edit to re-score). Green '_ok' columns = 1 if pred = gold."),
+    ("Legend", "Light-gray cells = human gold labels (edit to re-score). '_ok' columns = 1 if pred = gold."),
     ("Gold", "Gold labels and secondary labels written by the author. The official track is NOT the gold label."),
     ("Where to see all results in the code",
      (f"Everything is in the public repository {REPO}. Predictions per method: data/07_model_output/. "
@@ -413,8 +413,8 @@ def _readme(wb):
             c.font = Font(name=FONT, bold=(i == 0), size=10)
             c.alignment = Alignment(wrap_text=True, vertical="top")
     last = ws.max_row
-    ws.cell(last, 1).font = Font(name=FONT, bold=True, size=10, color="1F3864")
-    ws.cell(last, 2).font = Font(name=FONT, bold=True, size=10, color="1F3864")
+    ws.cell(last, 1).font = Font(name=FONT, bold=True, size=10)
+    ws.cell(last, 2).font = Font(name=FONT, bold=True, size=10)
     ws.row_dimensions[last].height = 45
     for r in range(first_note, last):
         ws.row_dimensions[r].height = 28
