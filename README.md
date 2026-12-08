@@ -51,9 +51,7 @@ The full track-to-label map is in [`config/params.yaml`](config/params.yaml).
 
 ## Pipeline
 
-```
-PDF ─► 1 extract ─► 2 language ─► 3 classify ─► 4 evaluate ─► evidence workbook
-```
+![Pipeline architecture](docs/figures/fig1_architecture.png)
 
 | Stage | Command | What it does |
 |---|---|---|
