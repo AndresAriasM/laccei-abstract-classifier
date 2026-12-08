@@ -27,3 +27,7 @@ data/08_reporting/no_english_abstract.csv
 docs/course/
 deliverables/*.docx
 deliverables/*.pdf
+
+# build artifacts
+*.egg-info/
+uv.lock
