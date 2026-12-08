@@ -3,12 +3,9 @@ Name: laccei-classifier
 Version: 0.1.0
 Summary: Topic classification of LACCEI proceedings abstracts: safe PDF extraction, language detection, keyword / transformer / LLM classifiers.
 Author: Andrés Arias
-License-Expression: MIT
 Project-URL: Repository, https://github.com/AndresAriasM/laccei-abstract-classifier
 Requires-Python: >=3.11
 Description-Content-Type: text/markdown
-License-File: LICENSE
-Dynamic: license-file
 
 # LACCEI Abstract Classifier
 
@@ -80,7 +77,7 @@ PDF ─► 1 extract ─► 2 language ─► 3 classify ─► 4 evaluate ─�
 Submissions are third-party text that an LLM will read, so the pipeline treats them as data at three layers:
 (1) the PDF extractor removes hidden text before extraction (on LACCEI 2026 it found hidden spans in 39 papers:
 ORCID links, template leftovers and one complete abstract in white text, but no attack); (2) the sanitizer flags
-override, role-play, label-steering and delimiter-escape patterns, with zero false positives on 1,162 real abstracts;
+override, role-play, label-steering and delimiter-escape patterns, with zero false positives on the 1,199 real abstracts;
 (3) the LLM prompt wraps each abstract in tags, neutralizes tag-like text inside it, and a strict parser rejects
 any output outside the label set. See `tests/unit/test_sanitize.py` and `tests/unit/test_pdf_extract.py`.
 
@@ -111,7 +108,8 @@ an Apple-silicon GPU (MPS); CPU works but is slower.
 | exact LLM prompts and raw responses, predictions, metrics | fine-tuned model weights |
 
 Only papers already **published** in the LACCEI 2026 proceedings were used. No author names, emails or
-affiliations are stored. The gold labels are the author's; the AI-proposed labels shown next to them
+affiliations are stored. The abstracts belong to their authors and are reproduced from the published
+proceedings for evaluation only. The gold labels are the author's; the AI-proposed labels shown next to them
 (`gold_proposed.csv`) are kept for transparency, and the author changed 7 of 60.
 
 ## Repository layout
@@ -135,17 +133,3 @@ AI-proposed labels (88% agreement), which may anchor the annotator. Abstracts wi
 
 Claude (Anthropic) helped write the pipeline code, proposed initial labels and drafted documentation. The author
 chose the problem and the labeling rule, decided every gold label, ran Gemini, and reviewed the code and results.
-
-## Citation
-
-If you use this code or data, please cite it (see [`CITATION.cff`](CITATION.cff)):
-
-```
-A. Arias, "LACCEI Abstract Classifier: classifying engineering-conference abstracts with keyword rules,
-transformers and LLMs," GitHub repository, 2026. https://github.com/AndresAriasM/laccei-abstract-classifier
-```
-
-## License
-
-Code: [MIT](LICENSE). The abstracts belong to their authors and are reproduced from the published LACCEI 2026
-proceedings for research and evaluation only.

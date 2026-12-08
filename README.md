@@ -99,7 +99,8 @@ an Apple-silicon GPU (MPS); CPU works but is slower.
 | exact LLM prompts and raw responses, predictions, metrics | fine-tuned model weights |
 
 Only papers already **published** in the LACCEI 2026 proceedings were used. No author names, emails or
-affiliations are stored. The gold labels are the author's; the AI-proposed labels shown next to them
+affiliations are stored. The abstracts belong to their authors and are reproduced from the published
+proceedings for evaluation only. The gold labels are the author's; the AI-proposed labels shown next to them
 (`gold_proposed.csv`) are kept for transparency, and the author changed 7 of 60.
 
 ## Repository layout
@@ -123,17 +124,3 @@ AI-proposed labels (88% agreement), which may anchor the annotator. Abstracts wi
 
 Claude (Anthropic) helped write the pipeline code, proposed initial labels and drafted documentation. The author
 chose the problem and the labeling rule, decided every gold label, ran Gemini, and reviewed the code and results.
-
-## Citation
-
-If you use this code or data, please cite it (see [`CITATION.cff`](CITATION.cff)):
-
-```
-A. Arias, "LACCEI Abstract Classifier: classifying engineering-conference abstracts with keyword rules,
-transformers and LLMs," GitHub repository, 2026. https://github.com/AndresAriasM/laccei-abstract-classifier
-```
-
-## License
-
-Code: [MIT](LICENSE). The abstracts belong to their authors and are reproduced from the published LACCEI 2026
-proceedings for research and evaluation only.
